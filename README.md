@@ -6,6 +6,24 @@ lyrics and the queue.
 
 It fills the Spotify window at whatever size it is, with fullscreen as an option.
 
+[![TV mode: switching panels, songs, video and photo](media/preview.webp)](media/demo.mp4)
+
+[Watch the full demo](media/demo.mp4) (2:28, no sound)
+
+## Screenshots
+
+| Lyrics and queue | Lyrics only |
+|---|---|
+| ![Next 3 songs above the lyrics, with controls](media/lyrics-and-queue.jpg) | ![Timed lyrics beside an artist photo](media/lyrics.jpg) |
+
+| Queue only | No panel |
+|---|---|
+| ![Current song and upcoming songs](media/queue.jpg) | ![Artist photo with controls](media/controls.jpg) |
+
+After 3 seconds without input, only the cover, title and artist stay:
+
+<img src="media/photo.jpg" width="50%" alt="Artist photo with the controls hidden">
+
 ## Features
 
 - **Video background**: plays the song's Canvas clip. It uses the VP9 version, so clips also work in Spotify's Linux
@@ -70,5 +88,14 @@ Your Spotify login is only ever used for requests to Spotify itself.
 - Copy-protected videos aren't supported.
 - Developed and used on Linux with Spotify 1.2.95 and Spicetify 2.46.4. Windows and macOS are untested.
 - It relies on Spotify's internal APIs, so a Spotify update can break it.
+
+## License
+
+Free to use, change and share, based on the MIT License with two extra conditions:
+
+- **Credit**: if you reupload it, modified or not, credit BebekXDW and link to this repository.
+- **No selling**: you may not sell it, alone or as part of something else, without prior written approval from BebekXDW.
+
+See [LICENSE](LICENSE) for the full terms. Photos, videos, cover art and lyrics in the previews belong to their owners.
 
 Not affiliated with Spotify or Spicetify.
