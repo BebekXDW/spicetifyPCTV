@@ -37,7 +37,10 @@ Newest release first.
   motion.
 - **No lyrics, no gap**: when a song has no lyrics, the queue takes over the space.
 
-### 1.0 (2026-12-27)
+### 1.0, the minimalist version (2026-12-27)
+
+Just the TV screen, without settings, playlists, volume slider or most animations. Still available under
+[Releases](https://github.com/BebekXDW/spicetifyPCTV/releases/tag/v1.0).
 
 - **TV button** in the player bar, which opens the TV screen at the size of the Spotify window.
 - **Fullscreen** as an option.
