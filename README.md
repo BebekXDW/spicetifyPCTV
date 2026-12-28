@@ -31,8 +31,25 @@ After 3 seconds without input, only the cover, title and artist stay:
 - **Photo fallback**: artist banner, then gallery, then profile picture, then the album cover.
 - **Lyrics**: Spotify's own, then [LRCLIB](https://lrclib.net), then NetEase Music. Timed lyrics follow the song and you can
   click a line to jump to it. Untimed ones scroll at an approximate pace.
-- **Queue**: the full list, or the next 3 songs above the lyrics when both are on.
+- **Queue**: the next 20 songs, or the next 3 above the lyrics when both are on. When a song has no lyrics, the queue
+  takes over the space.
+- **Playlists**: browse and search all your playlists, including those in folders and Liked Songs, and click one to play it.
+- **Volume**: slider, mute button, mouse wheel and keys.
+- **Animations** throughout, which can be sped up or switched off. They start switched off if your system asks for reduced motion.
 - Controls and cursor hide after 3 seconds. Your choices are remembered.
+
+## Settings
+
+The settings button (or S) opens a menu:
+
+| Group | What you can change |
+|---|---|
+| Panel | Left or right side, queue or lyrics on top, width, darkening |
+| Queue | Alignment, number of songs shown with lyrics |
+| Lyrics | Alignment, text size, scrolling with the song, searching other lyrics sites |
+| Song title | Position, text size, album cover |
+| Background | Mirror or zoom for narrow videos, dimming |
+| Controls | When they hide, animation speed |
 
 ## Install
 
@@ -66,11 +83,14 @@ These work while the TV screen is open.
 | Space | Play or pause |
 | Left / Right | Previous or next song |
 | Up / Down | Volume |
+| M | Mute |
 | L | Lyrics |
 | Q | Queue |
 | V | Video or artist photo |
+| P | Playlists |
+| S | Settings |
 | F | Fullscreen |
-| Esc | Close |
+| Esc | Close the playlists, the settings or the TV screen |
 
 ## Privacy
 
@@ -79,6 +99,8 @@ Lyrics are only looked up while the lyrics panel is open. If Spotify has no time
 - **LRCLIB** gets the title, artist, album and length.
 - **NetEase Music** gets the title and artist, and only if LRCLIB has no timed lyrics either. The request goes through
   Spicetify's public CORS relay.
+
+To stop both, switch off "Search other lyrics sites" in the settings.
 
 Your Spotify login is only ever used for requests to Spotify itself.
 
