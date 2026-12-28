@@ -26,17 +26,34 @@ After 3 seconds without input, only the cover, title and artist stay:
 
 ## Features
 
-- **Video background**: plays the song's Canvas clip. It uses the VP9 version, so clips also work in Spotify's Linux
-  build, which can't decode the usual H.264 files.
-- **Photo fallback**: artist banner, then gallery, then profile picture, then the album cover.
-- **Lyrics**: Spotify's own, then [LRCLIB](https://lrclib.net), then NetEase Music. Timed lyrics follow the song and you can
-  click a line to jump to it. Untimed ones scroll at an approximate pace.
-- **Queue**: the next 20 songs, or the next 3 above the lyrics when both are on. When a song has no lyrics, the queue
-  takes over the space.
+Newest release first.
+
+### 1.1 (2026-12-28)
+
+- **Settings menu**: layout, sizes, background and behaviour, see [Settings](#settings).
 - **Playlists**: browse and search all your playlists, including those in folders and Liked Songs, and click one to play it.
 - **Volume**: slider, mute button, mouse wheel and keys.
-- **Animations** throughout, which can be sped up or switched off. They start switched off if your system asks for reduced motion.
-- Controls and cursor hide after 3 seconds. Your choices are remembered.
+- **Animations** throughout, which can be sped up or switched off. They start switched off if your system asks for reduced
+  motion.
+- **No lyrics, no gap**: when a song has no lyrics, the queue takes over the space.
+
+### 1.0 (2026-12-27)
+
+- **TV button** in the player bar, which opens the TV screen at the size of the Spotify window.
+- **Fullscreen** as an option.
+- **Video background**: plays the song's Canvas clip. It uses the VP9 version, so clips also work in Spotify's Linux
+  build, which can't decode the usual H.264 files.
+- **Mirrored edge**: with a side panel open, a narrow clip continues behind it as its own mirror image instead of black.
+- **Photo background**: artist banner, then gallery, then profile picture, then the album cover. Used when there is no
+  clip, or always if you switch to Photo.
+- **Lyrics**: Spotify's own, then [LRCLIB](https://lrclib.net), then NetEase Music. Timed lyrics follow the song and you can
+  click a line to jump to it. Untimed ones scroll at an approximate pace.
+- **Queue**: the current song and the next 20, or the next 3 above the lyrics when both are on.
+- **Player controls**: play, previous, next, shuffle, repeat, like, and a progress bar you can click.
+- **Long titles** shrink to fit on one line.
+- **Keyboard shortcuts**, see [Keys](#keys).
+- **Auto-hide**: controls and cursor disappear after 3 seconds.
+- **Remembers** your open panels, video or photo, and fullscreen choice.
 
 ## Settings
 
